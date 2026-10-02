@@ -1,12 +1,4 @@
-"""
-Task 3 - Data Quality & Anomaly Profiling Module
-Primary Programmer: Kaycelyn Tigas
-
-Programmatic quality checks for both datasets: missing values, the known
-anomalies (Batanes prices, Bulacan 2025), province-key matching, and a
-preliminary completeness / match rate.
-Run alone:  python src/task3_quality_profiling.py
-"""
+# Task 3 - Data Quality & Anomaly Profiling Module
 import sys
 from pathlib import Path
 
@@ -20,9 +12,7 @@ from task1_production_loader import filter_target_regions_and_years, load_produc
 from task2_price_loader import load_prices, select_other_variety
 
 
-# ---------------------------------------------------------------------------
 # 1. Missing values
-# ---------------------------------------------------------------------------
 def missing_value_report(df, name):
     """Print df.isnull().sum() (only columns that have gaps, to keep it short)."""
     banner(f"Task 3: Missing values - {name}")
@@ -46,10 +36,7 @@ def missing_by_province(prices_selected):
     rates = provinces.set_index("Place")[months].isna().mean(axis=1) * 100
     return rates.round(1).sort_values(ascending=False)
 
-
-# ---------------------------------------------------------------------------
 # 2. Known anomalies
-# ---------------------------------------------------------------------------
 def check_batanes(prices_selected, production):
     """Confirm there is zero usable price data for Batanes."""
     banner("Task 3: Anomaly 1 - Batanes")
@@ -72,7 +59,6 @@ def check_batanes(prices_selected, production):
         print(f"Batanes production exists ({int(prod[qcols].notna().sum().sum())} quarters) "
               f"with {zeros} zero-value quarter(s), but it cannot be joined to a price.")
     return confirmed
-
 
 def check_bulacan_2025(prices_selected, production):
     """Check missingness and zero values for Bulacan in 2025."""
@@ -107,10 +93,7 @@ def check_zero_values(production, prices_selected):
     price_zeros = int((prices_selected[mcols] == 0).sum().sum())
     print(f"Price zeros (benchmark months): {price_zeros}")
 
-
-# ---------------------------------------------------------------------------
 # 3. Key matching and completeness
-# ---------------------------------------------------------------------------
 def check_province_keys(production, prices_selected):
     banner("Task 3: Province-name key match (integration key)")
     prod_names = set(production.loc[production["Level"] == "Province", "Place"])
@@ -120,7 +103,6 @@ def check_province_keys(production, prices_selected):
     print("In prices only    :", sorted(price_names - prod_names) or "none")
     print("Keys match exactly ->", prod_names == price_names)
     return prod_names & price_names
-
 
 def preliminary_quarterly_prices(prices_selected):
     """
@@ -137,7 +119,6 @@ def preliminary_quarterly_prices(prices_selected):
     result = pd.DataFrame(out)
     result.insert(0, "Place", provinces["Place"].values)
     return result.set_index("Place")
-
 
 def completeness_match_rate(production, prices_selected):
     """Share of province-quarter cells that have BOTH production and a price."""
@@ -176,7 +157,6 @@ def completeness_match_rate(production, prices_selected):
     print(gaps.to_string() if len(gaps) else "none")
     return both_u
 
-
 def print_summary(prices_selected, production):
     banner("Task 3: SUMMARY OF INITIAL DATA QUALITY FINDINGS")
     rates = missing_by_province(prices_selected)
@@ -193,7 +173,6 @@ def print_summary(prices_selected, production):
     worst = usable_rates.head(3).index.tolist()
     print(f"6. Largest price gaps among usable provinces: {', '.join(worst)}; "
           "check Q3 stability there.")
-
 
 def run():
     configure_display()
@@ -215,7 +194,6 @@ def run():
     check_province_keys(production, prices)
     completeness_match_rate(production, prices)
     print_summary(prices, production)
-
 
 if __name__ == "__main__":
     run()
