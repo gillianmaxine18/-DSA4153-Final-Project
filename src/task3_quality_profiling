@@ -1,11 +1,6 @@
 """
 Task 3 - Data Quality & Anomaly Profiling Module
-Primary Programmer: Kaycelyn Tigas
 
-Programmatic quality checks for both datasets: missing values, the known
-anomalies (Batanes prices, Bulacan 2025), province-key matching, and a
-preliminary completeness / match rate.
-Run alone:  python src/task3_quality_profiling.py
 """
 import sys
 from pathlib import Path
@@ -19,9 +14,7 @@ from common import (BENCHMARK_YEARS, DROPPED_PROVINCE, MONTH_TO_QUARTER,
 from task1_production_loader import filter_target_regions_and_years, load_production
 from task2_price_loader import load_prices, select_other_variety
 
-# ---------------------------------------------------------------------------
 # 1. Missing values
-# ---------------------------------------------------------------------------
 def missing_value_report(df, name):
     """Print df.isnull().sum() (only columns that have gaps, to keep it short)."""
     banner(f"Task 3: Missing values - {name}")
@@ -44,9 +37,7 @@ def missing_by_province(prices_selected):
     rates = provinces.set_index("Place")[months].isna().mean(axis=1) * 100
     return rates.round(1).sort_values(ascending=False)
 
-# ---------------------------------------------------------------------------
 # 2. Known anomalies
-# ---------------------------------------------------------------------------
 def check_batanes(prices_selected, production):
     """Confirm there is zero usable price data for Batanes."""
     banner("Task 3: Anomaly 1 - Batanes")
@@ -102,9 +93,7 @@ def check_zero_values(production, prices_selected):
     price_zeros = int((prices_selected[mcols] == 0).sum().sum())
     print(f"Price zeros (benchmark months): {price_zeros}")
 
-# ---------------------------------------------------------------------------
 # 3. Key matching and completeness
-# ---------------------------------------------------------------------------
 def check_province_keys(production, prices_selected):
     banner("Task 3: Province-name key match (integration key)")
     prod_names = set(production.loc[production["Level"] == "Province", "Place"])
