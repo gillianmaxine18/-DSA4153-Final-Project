@@ -1,5 +1,8 @@
 """
-Task 1 - Production Volume Data Loading & Profiling Module
+Task 1 - Production Volume Data Loading & Profiling Module:
+Loads the raw Palay production CSV (read-only), profiles it, and verifies
+that Regions I, II, III and the benchmark years are present.
+Run alone:  python src/task1_production_loader.py
 """
 import sys
 from pathlib import Path
