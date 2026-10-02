@@ -7,7 +7,8 @@ An empirical data pipeline that ingests, cleans, validates, and merges official 
   - **Temporal Granularity:** 2014–2025 sampled at 3-year triennial benchmark intervals (2014, 2017, 2020, 2023, 2025), evaluated quarterly (Q1–Q4).
   - **Primary Commodity:** Palay (Dry / Fresh Cereal Farmgate Prices in PHP/kg and Production Volume in Metric Tons).
 
-**Problem Statement**
+**Problem Statement:**
+
 Rice farmers' net incomes depend on both their harvest yield and the farmgate price they secure per kilogram. However, changes in production volume and local farmgate prices do not always move together, resulting in severe price drops during harvest surges in specific provinces. While agricultural policy discussions often evaluate rice prices at the national level, post-harvest support and buying station allocations occur province by province.
 
 This project delivers a diagnostic screening workflow that flags which provinces in Northern and Central Luzon combine high or growing palay production output with persistently weak farmgate prices, tracking these spatial patterns across 10+ years of official PSA data.
