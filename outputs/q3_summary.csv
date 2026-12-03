@@ -1,0 +1,147 @@
+﻿key,province,region,years_compared,years_flagged,persistent,years_flagged_strict,persistent_strict,years_compared_full_year,years_flagged_full_year,persistent_full_year,years_flagged_old_regions,run
+agusan del sur,Agusan del Sur,REGION XIII (CARAGA),5,4,True,2,False,5.0,4.0,True,4,with imputed
+antique,Antique,REGION VI (WESTERN VISAYAS),5,4,True,0,False,5.0,4.0,True,0,with imputed
+apayao,Apayao,CORDILLERA ADMINISTRATIVE REGION (CAR),5,4,True,0,False,5.0,3.0,True,4,with imputed
+davao de oro compostela valley,Davao de Oro (Compostela Valley),REGION XI (DAVAO REGION),5,4,True,0,False,5.0,4.0,True,4,with imputed
+northern samar,Northern Samar,REGION VIII (EASTERN VISAYAS),5,4,True,0,False,1.0,1.0,False,4,with imputed
+samar,Samar,REGION VIII (EASTERN VISAYAS),5,4,True,3,True,5.0,4.0,True,4,with imputed
+surigao del sur,Surigao del Sur,REGION XIII (CARAGA),5,4,True,0,False,5.0,4.0,True,4,with imputed
+zamboanga sibugay,Zamboanga Sibugay,REGION IX (ZAMBOANGA PENINSULA),5,4,True,0,False,5.0,4.0,True,4,with imputed
+camarines sur,Camarines Sur,REGION V (BICOL REGION),5,3,True,1,False,5.0,3.0,True,3,with imputed
+capiz,Capiz,REGION VI (WESTERN VISAYAS),5,3,True,1,False,5.0,3.0,True,3,with imputed
+palawan,Palawan,MIMAROPA REGION,5,3,True,1,False,5.0,3.0,True,3,with imputed
+pampanga,Pampanga,REGION III (CENTRAL LUZON),5,3,True,0,False,5.0,3.0,True,3,with imputed
+sultan kudarat,Sultan Kudarat,REGION XII (SOCCSKSARGEN),5,3,True,0,False,5.0,3.0,True,3,with imputed
+batangas,Batangas,REGION IV-A (CALABARZON),5,2,False,0,False,5.0,2.0,False,2,with imputed
+cagayan,Cagayan,REGION II (CAGAYAN VALLEY),5,2,False,0,False,5.0,2.0,False,2,with imputed
+cotabato,Cotabato,REGION XII (SOCCSKSARGEN),5,2,False,1,False,5.0,2.0,False,2,with imputed
+davao del norte,Davao del Norte,REGION XI (DAVAO REGION),5,2,False,0,False,5.0,2.0,False,2,with imputed
+laguna,Laguna,REGION IV-A (CALABARZON),5,2,False,0,False,5.0,2.0,False,2,with imputed
+leyte,Leyte,REGION VIII (EASTERN VISAYAS),5,2,False,1,False,4.0,3.0,True,2,with imputed
+masbate,Masbate,REGION V (BICOL REGION),5,2,False,0,False,5.0,2.0,False,2,with imputed
+nueva ecija,Nueva Ecija,REGION III (CENTRAL LUZON),5,2,False,1,False,5.0,2.0,False,2,with imputed
+oriental mindoro,Oriental Mindoro,MIMAROPA REGION,5,2,False,1,False,5.0,2.0,False,2,with imputed
+abra,Abra,CORDILLERA ADMINISTRATIVE REGION (CAR),5,1,False,0,False,5.0,1.0,False,1,with imputed
+bukidnon,Bukidnon,REGION X (NORTHERN MINDANAO),5,1,False,0,False,5.0,1.0,False,1,with imputed
+bulacan,Bulacan,REGION III (CENTRAL LUZON),5,1,False,0,False,5.0,1.0,False,1,with imputed
+ilocos norte,Ilocos Norte,REGION I (ILOCOS REGION),5,1,False,0,False,5.0,1.0,False,1,with imputed
+iloilo,Iloilo,REGION VI (WESTERN VISAYAS),5,1,False,1,False,5.0,1.0,False,2,with imputed
+isabela,Isabela,REGION II (CAGAYAN VALLEY),5,1,False,0,False,5.0,1.0,False,1,with imputed
+kalinga,Kalinga,CORDILLERA ADMINISTRATIVE REGION (CAR),5,1,False,0,False,5.0,1.0,False,1,with imputed
+negros oriental,Negros Oriental,NEGROS ISLAND REGION,2,1,False,0,False,,,,2,with imputed
+pangasinan,Pangasinan,REGION I (ILOCOS REGION),5,1,False,0,False,5.0,1.0,False,1,with imputed
+quezon,Quezon,REGION IV-A (CALABARZON),5,1,False,0,False,5.0,1.0,False,1,with imputed
+tarlac,Tarlac,REGION III (CENTRAL LUZON),5,1,False,0,False,5.0,1.0,False,1,with imputed
+agusan del norte,Agusan del Norte,REGION XIII (CARAGA),5,0,False,0,False,5.0,0.0,False,0,with imputed
+aklan,Aklan,REGION VI (WESTERN VISAYAS),5,0,False,0,False,5.0,0.0,False,0,with imputed
+albay,Albay,REGION V (BICOL REGION),5,0,False,0,False,5.0,0.0,False,0,with imputed
+aurora,Aurora,REGION III (CENTRAL LUZON),5,0,False,0,False,5.0,0.0,False,0,with imputed
+bataan,Bataan,REGION III (CENTRAL LUZON),5,0,False,0,False,5.0,0.0,False,0,with imputed
+benguet,Benguet,CORDILLERA ADMINISTRATIVE REGION (CAR),1,0,False,0,False,,,,0,with imputed
+biliran,Biliran,REGION VIII (EASTERN VISAYAS),5,0,False,0,False,5.0,0.0,False,0,with imputed
+camarines norte,Camarines Norte,REGION V (BICOL REGION),5,0,False,0,False,5.0,0.0,False,0,with imputed
+catanduanes,Catanduanes,REGION V (BICOL REGION),2,0,False,0,False,2.0,0.0,False,0,with imputed
+cavite,Cavite,REGION IV-A (CALABARZON),5,0,False,0,False,5.0,0.0,False,0,with imputed
+city of davao,City of Davao,REGION XI (DAVAO REGION),3,0,False,0,False,3.0,0.0,False,0,with imputed
+davao occidental,Davao Occidental,REGION XI (DAVAO REGION),1,0,False,0,False,1.0,0.0,False,0,with imputed
+davao oriental,Davao Oriental,REGION XI (DAVAO REGION),5,0,False,0,False,5.0,0.0,False,0,with imputed
+davao del sur,Davao del Sur,REGION XI (DAVAO REGION),5,0,False,0,False,5.0,0.0,False,0,with imputed
+eastern samar,Eastern Samar,REGION VIII (EASTERN VISAYAS),5,0,False,0,False,1.0,1.0,False,0,with imputed
+guimaras,Guimaras,REGION VI (WESTERN VISAYAS),5,0,False,0,False,5.0,0.0,False,0,with imputed
+ifugao,Ifugao,CORDILLERA ADMINISTRATIVE REGION (CAR),5,0,False,0,False,5.0,0.0,False,0,with imputed
+ilocos sur,Ilocos Sur,REGION I (ILOCOS REGION),5,0,False,0,False,5.0,0.0,False,0,with imputed
+la union,La Union,REGION I (ILOCOS REGION),5,0,False,0,False,5.0,0.0,False,0,with imputed
+lanao del norte,Lanao del Norte,REGION X (NORTHERN MINDANAO),5,0,False,0,False,5.0,0.0,False,0,with imputed
+marinduque,Marinduque,MIMAROPA REGION,3,0,False,0,False,,,,0,with imputed
+misamis occidental,Misamis Occidental,REGION X (NORTHERN MINDANAO),5,0,False,0,False,5.0,0.0,False,0,with imputed
+misamis oriental,Misamis Oriental,REGION X (NORTHERN MINDANAO),5,0,False,0,False,5.0,0.0,False,0,with imputed
+mountain province,Mountain Province,CORDILLERA ADMINISTRATIVE REGION (CAR),2,0,False,0,False,1.0,0.0,False,0,with imputed
+negros occidental,Negros Occidental,NEGROS ISLAND REGION,2,0,False,0,False,,,,1,with imputed
+nueva vizcaya,Nueva Vizcaya,REGION II (CAGAYAN VALLEY),5,0,False,0,False,5.0,0.0,False,0,with imputed
+occidental mindoro,Occidental Mindoro,MIMAROPA REGION,5,0,False,0,False,5.0,0.0,False,0,with imputed
+quirino,Quirino,REGION II (CAGAYAN VALLEY),5,0,False,0,False,5.0,0.0,False,0,with imputed
+rizal,Rizal,REGION IV-A (CALABARZON),5,0,False,0,False,5.0,0.0,False,0,with imputed
+romblon,Romblon,MIMAROPA REGION,5,0,False,0,False,5.0,0.0,False,0,with imputed
+sarangani,Sarangani,REGION XII (SOCCSKSARGEN),5,0,False,0,False,5.0,0.0,False,0,with imputed
+siquijor,Siquijor,NEGROS ISLAND REGION,2,0,False,0,False,,,,0,with imputed
+sorsogon,Sorsogon,REGION V (BICOL REGION),5,0,False,0,False,5.0,0.0,False,0,with imputed
+south cotabato,South Cotabato,REGION XII (SOCCSKSARGEN),5,0,False,0,False,5.0,0.0,False,0,with imputed
+southern leyte,Southern Leyte,REGION VIII (EASTERN VISAYAS),5,0,False,0,False,5.0,0.0,False,0,with imputed
+surigao del norte,Surigao del Norte,REGION XIII (CARAGA),5,0,False,0,False,5.0,0.0,False,0,with imputed
+zambales,Zambales,REGION III (CENTRAL LUZON),5,0,False,0,False,5.0,0.0,False,0,with imputed
+zamboanga city,Zamboanga City,REGION IX (ZAMBOANGA PENINSULA),3,0,False,0,False,3.0,0.0,False,0,with imputed
+zamboanga del norte,Zamboanga del Norte,REGION IX (ZAMBOANGA PENINSULA),5,0,False,0,False,5.0,0.0,False,0,with imputed
+zamboanga del sur,Zamboanga del Sur,REGION IX (ZAMBOANGA PENINSULA),5,0,False,0,False,5.0,0.0,False,0,with imputed
+agusan del sur,Agusan del Sur,REGION XIII (CARAGA),5,4,True,2,False,5.0,4.0,True,4,observed only
+antique,Antique,REGION VI (WESTERN VISAYAS),5,4,True,0,False,5.0,4.0,True,0,observed only
+apayao,Apayao,CORDILLERA ADMINISTRATIVE REGION (CAR),5,4,True,0,False,5.0,4.0,True,4,observed only
+davao de oro compostela valley,Davao de Oro (Compostela Valley),REGION XI (DAVAO REGION),5,4,True,0,False,5.0,4.0,True,4,observed only
+northern samar,Northern Samar,REGION VIII (EASTERN VISAYAS),5,4,True,0,False,1.0,1.0,False,4,observed only
+samar,Samar,REGION VIII (EASTERN VISAYAS),5,4,True,3,True,5.0,4.0,True,4,observed only
+surigao del sur,Surigao del Sur,REGION XIII (CARAGA),5,4,True,0,False,5.0,4.0,True,4,observed only
+zamboanga sibugay,Zamboanga Sibugay,REGION IX (ZAMBOANGA PENINSULA),5,4,True,0,False,5.0,4.0,True,4,observed only
+camarines sur,Camarines Sur,REGION V (BICOL REGION),5,3,True,1,False,5.0,2.0,False,3,observed only
+capiz,Capiz,REGION VI (WESTERN VISAYAS),5,3,True,1,False,5.0,3.0,True,3,observed only
+palawan,Palawan,MIMAROPA REGION,5,3,True,1,False,5.0,3.0,True,3,observed only
+pampanga,Pampanga,REGION III (CENTRAL LUZON),5,3,True,0,False,5.0,3.0,True,3,observed only
+sultan kudarat,Sultan Kudarat,REGION XII (SOCCSKSARGEN),5,3,True,0,False,5.0,3.0,True,3,observed only
+batangas,Batangas,REGION IV-A (CALABARZON),5,2,False,0,False,5.0,2.0,False,2,observed only
+cagayan,Cagayan,REGION II (CAGAYAN VALLEY),5,2,False,0,False,5.0,2.0,False,2,observed only
+cotabato,Cotabato,REGION XII (SOCCSKSARGEN),5,2,False,1,False,5.0,2.0,False,2,observed only
+davao del norte,Davao del Norte,REGION XI (DAVAO REGION),5,2,False,0,False,5.0,2.0,False,2,observed only
+kalinga,Kalinga,CORDILLERA ADMINISTRATIVE REGION (CAR),5,2,False,0,False,4.0,1.0,False,2,observed only
+laguna,Laguna,REGION IV-A (CALABARZON),5,2,False,0,False,5.0,2.0,False,2,observed only
+leyte,Leyte,REGION VIII (EASTERN VISAYAS),5,2,False,1,False,4.0,3.0,True,2,observed only
+masbate,Masbate,REGION V (BICOL REGION),5,2,False,0,False,4.0,2.0,False,2,observed only
+nueva ecija,Nueva Ecija,REGION III (CENTRAL LUZON),5,2,False,1,False,5.0,2.0,False,2,observed only
+oriental mindoro,Oriental Mindoro,MIMAROPA REGION,5,2,False,1,False,5.0,2.0,False,2,observed only
+abra,Abra,CORDILLERA ADMINISTRATIVE REGION (CAR),5,1,False,0,False,5.0,1.0,False,1,observed only
+bukidnon,Bukidnon,REGION X (NORTHERN MINDANAO),5,1,False,0,False,5.0,1.0,False,1,observed only
+bulacan,Bulacan,REGION III (CENTRAL LUZON),4,1,False,0,False,4.0,1.0,False,1,observed only
+ilocos norte,Ilocos Norte,REGION I (ILOCOS REGION),5,1,False,0,False,5.0,1.0,False,1,observed only
+iloilo,Iloilo,REGION VI (WESTERN VISAYAS),5,1,False,1,False,5.0,1.0,False,2,observed only
+isabela,Isabela,REGION II (CAGAYAN VALLEY),5,1,False,0,False,5.0,1.0,False,1,observed only
+negros oriental,Negros Oriental,NEGROS ISLAND REGION,2,1,False,0,False,,,,2,observed only
+pangasinan,Pangasinan,REGION I (ILOCOS REGION),5,1,False,0,False,5.0,1.0,False,1,observed only
+quezon,Quezon,REGION IV-A (CALABARZON),5,1,False,0,False,5.0,1.0,False,1,observed only
+tarlac,Tarlac,REGION III (CENTRAL LUZON),5,1,False,0,False,5.0,1.0,False,1,observed only
+agusan del norte,Agusan del Norte,REGION XIII (CARAGA),5,0,False,0,False,5.0,0.0,False,0,observed only
+aklan,Aklan,REGION VI (WESTERN VISAYAS),5,0,False,0,False,5.0,0.0,False,0,observed only
+albay,Albay,REGION V (BICOL REGION),5,0,False,0,False,5.0,0.0,False,0,observed only
+aurora,Aurora,REGION III (CENTRAL LUZON),5,0,False,0,False,5.0,0.0,False,0,observed only
+bataan,Bataan,REGION III (CENTRAL LUZON),5,0,False,0,False,5.0,0.0,False,0,observed only
+benguet,Benguet,CORDILLERA ADMINISTRATIVE REGION (CAR),1,0,False,0,False,,,,0,observed only
+biliran,Biliran,REGION VIII (EASTERN VISAYAS),5,0,False,0,False,5.0,0.0,False,0,observed only
+camarines norte,Camarines Norte,REGION V (BICOL REGION),5,0,False,0,False,5.0,0.0,False,0,observed only
+catanduanes,Catanduanes,REGION V (BICOL REGION),2,0,False,0,False,2.0,0.0,False,0,observed only
+cavite,Cavite,REGION IV-A (CALABARZON),5,0,False,0,False,5.0,0.0,False,0,observed only
+city of davao,City of Davao,REGION XI (DAVAO REGION),3,0,False,0,False,3.0,0.0,False,0,observed only
+davao occidental,Davao Occidental,REGION XI (DAVAO REGION),1,0,False,0,False,1.0,0.0,False,0,observed only
+davao oriental,Davao Oriental,REGION XI (DAVAO REGION),5,0,False,0,False,5.0,0.0,False,0,observed only
+davao del sur,Davao del Sur,REGION XI (DAVAO REGION),5,0,False,0,False,5.0,0.0,False,0,observed only
+eastern samar,Eastern Samar,REGION VIII (EASTERN VISAYAS),5,0,False,0,False,1.0,1.0,False,0,observed only
+guimaras,Guimaras,REGION VI (WESTERN VISAYAS),5,0,False,0,False,5.0,0.0,False,0,observed only
+ifugao,Ifugao,CORDILLERA ADMINISTRATIVE REGION (CAR),5,0,False,0,False,5.0,0.0,False,0,observed only
+ilocos sur,Ilocos Sur,REGION I (ILOCOS REGION),5,0,False,0,False,5.0,0.0,False,0,observed only
+la union,La Union,REGION I (ILOCOS REGION),5,0,False,0,False,5.0,0.0,False,0,observed only
+lanao del norte,Lanao del Norte,REGION X (NORTHERN MINDANAO),5,0,False,0,False,5.0,0.0,False,0,observed only
+marinduque,Marinduque,MIMAROPA REGION,3,0,False,0,False,,,,0,observed only
+misamis occidental,Misamis Occidental,REGION X (NORTHERN MINDANAO),5,0,False,0,False,5.0,0.0,False,0,observed only
+misamis oriental,Misamis Oriental,REGION X (NORTHERN MINDANAO),5,0,False,0,False,5.0,0.0,False,0,observed only
+mountain province,Mountain Province,CORDILLERA ADMINISTRATIVE REGION (CAR),2,0,False,0,False,1.0,0.0,False,0,observed only
+negros occidental,Negros Occidental,NEGROS ISLAND REGION,2,0,False,0,False,,,,1,observed only
+nueva vizcaya,Nueva Vizcaya,REGION II (CAGAYAN VALLEY),5,0,False,0,False,5.0,0.0,False,0,observed only
+occidental mindoro,Occidental Mindoro,MIMAROPA REGION,5,0,False,0,False,5.0,0.0,False,0,observed only
+quirino,Quirino,REGION II (CAGAYAN VALLEY),5,0,False,0,False,5.0,0.0,False,0,observed only
+rizal,Rizal,REGION IV-A (CALABARZON),5,0,False,0,False,5.0,0.0,False,0,observed only
+romblon,Romblon,MIMAROPA REGION,5,0,False,0,False,5.0,0.0,False,0,observed only
+sarangani,Sarangani,REGION XII (SOCCSKSARGEN),5,0,False,0,False,5.0,0.0,False,0,observed only
+siquijor,Siquijor,NEGROS ISLAND REGION,2,0,False,0,False,,,,0,observed only
+sorsogon,Sorsogon,REGION V (BICOL REGION),5,0,False,0,False,5.0,1.0,False,0,observed only
+south cotabato,South Cotabato,REGION XII (SOCCSKSARGEN),5,0,False,0,False,5.0,0.0,False,0,observed only
+southern leyte,Southern Leyte,REGION VIII (EASTERN VISAYAS),5,0,False,0,False,5.0,0.0,False,0,observed only
+surigao del norte,Surigao del Norte,REGION XIII (CARAGA),5,0,False,0,False,5.0,0.0,False,0,observed only
+zambales,Zambales,REGION III (CENTRAL LUZON),5,0,False,0,False,5.0,0.0,False,0,observed only
+zamboanga city,Zamboanga City,REGION IX (ZAMBOANGA PENINSULA),3,0,False,0,False,3.0,0.0,False,0,observed only
+zamboanga del norte,Zamboanga del Norte,REGION IX (ZAMBOANGA PENINSULA),5,0,False,0,False,5.0,0.0,False,0,observed only
+zamboanga del sur,Zamboanga del Sur,REGION IX (ZAMBOANGA PENINSULA),5,0,False,0,False,5.0,0.0,False,0,observed only
