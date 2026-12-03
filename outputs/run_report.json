@@ -1,0 +1,111 @@
+{
+  "warnings": [
+    "Historical-trend estimates miss observed prices by a median of 49.07%. Do not rely on 'with imputed' results; compare them with 'observed only'."
+  ],
+  "production": {
+    "encoding": "utf-8",
+    "places_by_level": {
+      "province": 91,
+      "region": 17,
+      "national": 1
+    },
+    "unknown_symbols": [],
+    "zero_quarters_treated_as_missing": {
+      "City of Davao": 17,
+      "Davao Occidental": 20,
+      "Zamboanga City": 17
+    },
+    "combined_boundaries": {
+      "Maguindanao": [
+        "Maguindanao del Norte",
+        "Maguindanao del Sur"
+      ]
+    },
+    "exact_duplicates_removed": 0,
+    "listed_under_two_regions": {
+      "Negros Occidental": [
+        "NEGROS ISLAND REGION",
+        "REGION VI (WESTERN VISAYAS)"
+      ],
+      "Negros Oriental": [
+        "NEGROS ISLAND REGION",
+        "REGION VII (CENTRAL VISAYAS)"
+      ],
+      "Siquijor": [
+        "NEGROS ISLAND REGION",
+        "REGION VII (CENTRAL VISAYAS)"
+      ],
+      "Sulu": [
+        "BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)",
+        "REGION IX (ZAMBOANGA PENINSULA)"
+      ]
+    },
+    "empty_or_zero_repeats_removed": 192,
+    "identical_series_to_review": []
+  },
+  "price": {
+    "encoding": "utf-8",
+    "places_by_level": {
+      "province": 92,
+      "region": 18,
+      "national": 1
+    },
+    "unknown_symbols": [],
+    "combined_boundaries": {
+      "Maguindanao": [
+        "Maguindanao del Norte",
+        "Maguindanao del Sur"
+      ]
+    },
+    "exact_duplicates_removed": 277,
+    "listed_under_two_regions": {
+      "Negros Occidental": [
+        "NEGROS ISLAND REGION",
+        "REGION VI (WESTERN VISAYAS)"
+      ],
+      "Negros Oriental": [
+        "NEGROS ISLAND REGION",
+        "REGION VII (CENTRAL VISAYAS)"
+      ],
+      "Siquijor": [
+        "NEGROS ISLAND REGION",
+        "REGION VII (CENTRAL VISAYAS)"
+      ]
+    },
+    "empty_or_zero_repeats_removed": 299,
+    "identical_series_to_review": []
+  },
+  "provinces_dropped_no_price": [
+    "Bacolod City",
+    "Batanes",
+    "Butuan City",
+    "Dinagat Islands",
+    "Puerto Princesa City",
+    "Sulu",
+    "Tawi-tawi"
+  ],
+  "unmatched_provinces": {
+    "production_only": [
+      "bacolod city",
+      "batanes",
+      "butuan city",
+      "dinagat islands",
+      "puerto princesa city",
+      "sulu",
+      "tawi tawi"
+    ],
+    "price_only": []
+  },
+  "provinces_without_region": [],
+  "price_quarters_imputed": 6,
+  "production_quarters_imputed": 8,
+  "price_quarters_still_missing": 420,
+  "backtest_median_abs_pct_error": {
+    "historical_trend": 49.07,
+    "peer_change": 4.07
+  },
+  "raw_sha256": {
+    "D:\\-DSA4153-Final-Project\\data\\production_all.csv": "92bbdda9e270478cbd4bf6cd1df103acffc06cab592fa8b15609458d2f6f3a1a",
+    "D:\\-DSA4153-Final-Project\\data\\prices_all.csv": "ce9fcc42bbaebe9c3d5df75346705237adc168ac7f7e3c949a42bf58ce6b0eee"
+  }
+}

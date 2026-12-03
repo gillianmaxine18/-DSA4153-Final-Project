@@ -192,17 +192,17 @@ Owners follow the component each member is primary on: Estilloso (Acquisition, A
 - **A4.** Remove the duplicate "Initial Python Inspection" section from the proposal. Evidence: updated PDF. Owner: Laudato
 - **A5.** Rehearse the 5-minute presentation, with local files available if the connection fails. Evidence: rehearsal done. Owner: everyone
 
----
+- ---
 
 ## AI Usage Disclosure
 In accordance with course academic integrity guidelines, generative AI tools were used strictly as a coding and editorial assistant to:
-1. Refactor the modular `palay/` package structure and generate unit test boilerplate (`tests/`).
+1. Refactor modular package structure (`palay/`) and generate unit test boilerplate (`tests/`).
 2. Draft documentation templates, Markdown formatting, and phrasing checks.
 
-All statistical logic, PSA OpenSTAT data filtering decisions (nationwide all-regions expansion, Other Variety farmgate prices, Batanes zero-price exclusion, Option B imputation with flag columns for Bulacan 2025, regional-average yearly benchmarking, and pre/post-2019 RTL comparisons), empirical outputs, and defense interpretations were independently verified and executed by the group members.
+All statistical logic, PSA OpenSTAT data filtering decisions (Regions I–III, Other Variety farmgate prices, Batanes exclusion, and Bulacan 2025 missingness rules), empirical outputs, and defence interpretations were independently verified and executed by the group members.
 
 ## Individual Contribution Statements
-- **Gillian Maxine Estilloso (`gillian-f1-f2-f7`):** Led repository architecture, nationwide problem framing (`F1`), Q1 annualized price trajectories and Q2 rank correlation wording (`palay/analysis.py`, `F2`), regional-average high-production/low-price flag benchmarking (`F7`), `notebooks/final_analysis.ipynb`, and final report integration.
-- **Hans Adrian Laudato (`hans-f5`):** Implemented zero-price validation rules including Batanes exclusion (`palay/validation.py`, `F3`), diagnostic charts and province rankings with the 2019 RTL policy marker (`palay/visualization.py`, `F5`), imputation runtime benchmarking (`benchmarks/benchmark_impute.py`), and data documentation.
-- **Kaycelyn Tigas (`kaycelyn-f4-f6`):** Built geographic standardization (`palay/cleaning.py`, `palay/aliases.csv`, `palay/boundaries.csv`), implemented Option B imputation with flag columns and sensitivity comparisons for Bulacan 2025 (`F4`), documented all-region missingness handling (`F6`), and authored cleaning/acquisition unit tests.
-- **Giana Elisha Tuplano (`giana-f8-f9`):** Engineered quarterly dataset integration and nationwide match-rate auditing (`palay/integration.py`, `F8`), centralized logging (`palay/logging_setup.py`), end-to-end pipeline orchestration (`run_pipeline.py`), dependency pinning (`requirements.txt`), and full `pytest` and number-traceability verification (`F9`).
+- **Gillian Maxine (`gillian-f1-f2-f7`):** Led repository architecture, problem framing, Q1/Q2 statistical synthesis (`palay/analysis.py`), regional flag interpretation (F7), `notebooks/final_analysis.ipynb`, and final report integration.
+- **Hans Adrian O. Laudato (`hans-f5`):** Implemented validation rules (`palay/validation.py`), diagnostic visualisations with the 2019 RTL policy marker (`palay/visualization.py`), price-coverage auditing including Batanes (F3), and imputation runtime benchmarking (`benchmarks/benchmark_impute.py`).
+- **Kaycelyn (`kaycelyn-f4-f6`):** Built data cleaning and geographic standardisation (`palay/cleaning.py`, `palay/aliases.csv`, `palay/boundaries.csv`), documented the BARMM structural total gap (F6), evaluated Bulacan 2025 sensitivity (F4), and authored cleaning/acquisition unit tests.
+- **Giana (`giana-f8-f9`):** Engineered quarterly dataset integration and match-rate auditing (`palay/integration.py`, F8), centralised logging (`palay/logging_setup.py`), end-to-end CLI orchestration (`run_pipeline.py`), dependency pinning (`requirements.txt`), and full `pytest` verification (F9).
