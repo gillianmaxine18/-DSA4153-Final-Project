@@ -203,7 +203,7 @@ Other sources: PSA OpenSTAT data; pandas, NumPy, SciPy and Matplotlib documentat
 
 ## Individual Contribution Statements
 
-Each entry covers what each member wrote directly, what AI-drafted code they ran or reviewed (see the AI Usage Disclosure), and how they verified it.
+Each entry covers what each member wrote directly, what they ran or reviewed, and how they verified it.
 
 - **Gillian Maxine Estilloso (`gillianmaxine18`):** Built the Week 8 Task 1 production loader (`src/task1_production_loader.py`) and restored it after it was deleted. For the final submission, ran the AI-assisted pipeline (`run_pipeline.py`, `palay/analysis.py`) on the full all-region PSA datasets, merged the team's changes into `main`, adjusted chart colors (`palay/visualization.py`), rewrote the README, executed and exported `notebooks/final_analysis.ipynb` (`notebooks/final_analysis.html`), updated this log, and assembled the technical report PDF, slides PDF, and final ZIP archive. Verified outputs with `python -m pytest -q`, compared the annual price figures and Q2 correlation against a raw PSA cross-check done with Claude's help, and reviewed Giana's integration work (4,128 joined rows, 0 duplicate keys, 7 unmatched provinces). Able to walk through Q1–Q3 logic and the joined table.
 
