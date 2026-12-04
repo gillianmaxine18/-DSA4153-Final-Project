@@ -1,0 +1,340 @@
+
+==============================================================================
+PART 1 of 3 - LOADING, ALL REGIONS
+==============================================================================
+
+==============================================================================
+PRODUCTION: df.shape
+==============================================================================
+(109, 282) -> 109 rows x 282 columns
+
+==============================================================================
+PRODUCTION: df.info()
+==============================================================================
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 109 entries, 0 to 108
+Columns: 282 entries, Ecosystem/Croptype to 2026 Annual
+dtypes: float64(280), object(2)
+memory usage: 240.3+ KB
+
+==============================================================================
+PRODUCTION: df.dtypes (count of each type)
+==============================================================================
+float64    280
+object       2
+Name: count, dtype: int64
+
+First 3 and last 2 columns and their types:
+Ecosystem/Croptype     object
+Geolocation            object
+1987 Quarter 1        float64
+2026 Semester 2       float64
+2026 Annual           float64
+dtype: object
+
+==============================================================================
+PRODUCTION: df.head()
+==============================================================================
+  Ecosystem/Croptype                               Geolocation  1987 Quarter 1  1987 Quarter 2  ...  2026 Quarter 3  2026 Quarter 4  2026 Semester 2  2026 Annual
+0              Palay                               PHILIPPINES       2168648.0       1367237.0  ...      3082354.55             NaN              NaN          NaN
+1              Palay  ..CORDILLERA ADMINISTRATIVE REGION (CAR)          9684.0         55376.0  ...        38973.56             NaN              NaN          NaN
+2              Palay                                  ....Abra           325.0          6595.0  ...         5518.59             NaN              NaN          NaN
+3              Palay                                ....Apayao             0.0             0.0  ...         4383.61             NaN              NaN          NaN
+4              Palay                               ....Benguet           105.0          1385.0  ...         4183.77             NaN              NaN          NaN
+
+[5 rows x 282 columns]
+
+==============================================================================
+FARMGATE PRICES: df.shape
+==============================================================================
+(222, 223) -> 222 rows x 223 columns
+
+==============================================================================
+FARMGATE PRICES: df.info()
+==============================================================================
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 222 entries, 0 to 221
+Columns: 223 entries, Geolocation to 2026 Annual
+dtypes: float64(221), object(2)
+memory usage: 386.9+ KB
+
+==============================================================================
+FARMGATE PRICES: df.dtypes (count of each type)
+==============================================================================
+float64    221
+object       2
+Name: count, dtype: int64
+
+First 3 and last 2 columns and their types:
+Geolocation       object
+Commodity         object
+2010 January     float64
+2026 December    float64
+2026 Annual      float64
+dtype: object
+
+==============================================================================
+FARMGATE PRICES: df.head()
+==============================================================================
+                                Geolocation                                     Commodity  2010 January  2010 February  ...  2026 October  2026 November  2026 December  2026 Annual
+0                               PHILIPPINES    Palay [Paddy] Fancy, dry (conv. to 14% mc)           NaN            NaN  ...         22.96            NaN            NaN          NaN
+1                               PHILIPPINES  Palay [Paddy] Other Variety, dry (conv. t...         14.82          15.34  ...         21.27            NaN            NaN          NaN
+2           ..National Capital Region (NCR)    Palay [Paddy] Fancy, dry (conv. to 14% mc)           NaN            NaN  ...           NaN            NaN            NaN          NaN
+3           ..National Capital Region (NCR)  Palay [Paddy] Other Variety, dry (conv. t...           NaN            NaN  ...           NaN            NaN            NaN          NaN
+4  ..Cordillera Administrative Region (CAR)    Palay [Paddy] Fancy, dry (conv. to 14% mc)           NaN            NaN  ...           NaN            NaN            NaN          NaN
+
+[5 rows x 223 columns]
+
+==============================================================================
+Places in the production file (as downloaded)
+==============================================================================
+Rows by level: {'Province': 91, 'Region': 17, 'National': 1}
+Province/city names: 87 | regions: 17
+
+Provinces and cities listed per region:
+Region
+BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)    6
+CORDILLERA ADMINISTRATIVE REGION (CAR)                     6
+MIMAROPA REGION                                            6
+NEGROS ISLAND REGION                                       4
+REGION I (ILOCOS REGION)                                   4
+REGION II (CAGAYAN VALLEY)                                 5
+REGION III (CENTRAL LUZON)                                 7
+REGION IV-A (CALABARZON)                                   5
+REGION IX (ZAMBOANGA PENINSULA)                            5
+REGION V (BICOL REGION)                                    6
+REGION VI (WESTERN VISAYAS)                                6
+REGION VII (CENTRAL VISAYAS)                               4
+REGION VIII (EASTERN VISAYAS)                              6
+REGION X (NORTHERN MINDANAO)                               5
+REGION XI (DAVAO REGION)                                   6
+REGION XII (SOCCSKSARGEN)                                  4
+REGION XIII (CARAGA)                                       6
+
+Listed more than once:
+Place
+Negros Occidental    REGION VI (WESTERN VISAYAS) | NEGROS ISLA...
+Negros Oriental      NEGROS ISLAND REGION | REGION VII (CENTRA...
+Siquijor             NEGROS ISLAND REGION | REGION VII (CENTRA...
+Sulu                 REGION IX (ZAMBOANGA PENINSULA) | BANGSAM...
+
+==============================================================================
+Places in the price file (as downloaded)
+==============================================================================
+Rows by level: {'Province': 92, 'Region': 18, 'National': 1}
+Province/city names: 88 | regions: 18
+
+Provinces and cities listed per region:
+Region
+BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)    7
+Cordillera Administrative Region (CAR)                     6
+MIMAROPA REGION                                            6
+NEGROS ISLAND REGION                                       4
+REGION I (ILOCOS REGION)                                   4
+REGION II (CAGAYAN VALLEY)                                 5
+REGION III (CENTRAL LUZON)                                 7
+REGION IV-A (CALABARZON)                                   5
+REGION IX (ZAMBOANGA PENINSULA)                            5
+REGION V (BICOL REGION)                                    6
+REGION VI (WESTERN VISAYAS)                                6
+REGION VII (CENTRAL VISAYAS)                               4
+REGION VIII (EASTERN VISAYAS)                              6
+REGION X (NORTHERN MINDANAO)                               5
+REGION XI (DAVAO REGION)                                   6
+REGION XII (SOCCSKSARGEN)                                  4
+REGION XIII (Caraga)                                       6
+
+Listed more than once:
+Place
+Negros Occidental    REGION VI (WESTERN VISAYAS) | NEGROS ISLA...
+Negros Oriental      NEGROS ISLAND REGION | REGION VII (CENTRA...
+Siquijor             NEGROS ISLAND REGION | REGION VII (CENTRA...
+Sulu                 REGION IX (ZAMBOANGA PENINSULA) | BANGSAM...
+
+==============================================================================
+Task 2: Commodity inspection
+==============================================================================
+Unique commodities:
+  - Palay [Paddy] Fancy, dry (conv. to 14% mc)
+  - Palay [Paddy] Other Variety, dry (conv. to 14% mc)
+
+Missing-data rate by commodity (share of monthly cells that are empty):
+                                         Commodity  Rows  Missing % (2014-2025)  Missing % (benchmark yrs)
+        Palay [Paddy] Fancy, dry (conv. to 14% mc)   111                   96.0                       96.2
+Palay [Paddy] Other Variety, dry (conv. to 14% mc)   111                   27.7                       27.7
+
+'Fancy' is 96.0% missing (proposal: ~94%) -> CONFIRMED.
+Decision: exclude 'Fancy', analyse 'Other Variety' only.
+
+==============================================================================
+PART 2 of 3 - DATA QUALITY AS DOWNLOADED (study years only)
+==============================================================================
+
+==============================================================================
+Task 3: Missing values - PRODUCTION, 2014-2025 quarters
+==============================================================================
+Total missing cells: 413 of 5232 (7.9%)
+df.isnull().sum() - 48 of 48 columns have gaps (showing the 10 with the most):
+2014 Quarter 1    9
+2019 Quarter 2    9
+2019 Quarter 4    9
+2014 Quarter 2    9
+2020 Quarter 2    9
+2020 Quarter 3    9
+2020 Quarter 4    9
+2021 Quarter 1    9
+2021 Quarter 2    9
+2021 Quarter 3    9
+
+==============================================================================
+Task 3: Missing values - PRICES, 2014-2025 months (includes Fancy)
+==============================================================================
+Total missing cells: 19780 of 31968 (61.9%)
+df.isnull().sum() - 144 of 144 columns have gaps (showing the 10 with the most):
+2023 July       150
+2019 July       150
+2018 July       149
+2023 August     149
+2020 July       149
+2014 January    148
+2023 January    148
+2021 August     147
+2019 January    147
+2017 June       147
+
+==============================================================================
+Production zeros as downloaded, 2014-2025 (zero is not the same as missing)
+==============================================================================
+            Place                                                  Region  zero_quarters
+          Batanes                              REGION II (CAGAYAN VALLEY)             11
+Negros Occidental                             REGION VI (WESTERN VISAYAS)              1
+  Negros Oriental                            REGION VII (CENTRAL VISAYAS)              1
+         Siquijor                            REGION VII (CENTRAL VISAYAS)              1
+   Zamboanga City                         REGION IX (ZAMBOANGA PENINSULA)             17
+ Davao Occidental                                REGION XI (DAVAO REGION)             20
+    City of Davao                                REGION XI (DAVAO REGION)             17
+          Basilan BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)              1
+             Sulu BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)             34
+        Tawi-tawi BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)             25
+
+==============================================================================
+PART 3 of 3 - DATA QUALITY AFTER CLEANING RULES
+==============================================================================
+production: listed_under_two_regions = {'Negros Occidental': ['NEGROS ISLAND REGION', 'REGION VI (WESTERN VISAYAS)'], 'Negros Oriental': ['NEGROS ISLAND REGION', 'REGION VII (CENTRAL VISAYAS)'], 'Siquijor': ['NEGROS ISLAND REGION', 'REGION VII (CENTRAL VISAYAS)'], 'Sulu': ['BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)', 'REGION IX (ZAMBOANGA PENINSULA)']}
+production: combined_boundaries = {'Maguindanao': ['Maguindanao del Norte', 'Maguindanao del Sur']}
+production: zero_quarters_treated_as_missing = {'City of Davao': 17, 'Davao Occidental': 20, 'Zamboanga City': 17}
+price: listed_under_two_regions = {'Negros Occidental': ['NEGROS ISLAND REGION', 'REGION VI (WESTERN VISAYAS)'], 'Negros Oriental': ['NEGROS ISLAND REGION', 'REGION VII (CENTRAL VISAYAS)'], 'Siquijor': ['NEGROS ISLAND REGION', 'REGION VII (CENTRAL VISAYAS)']}
+price: combined_boundaries = {'Maguindanao': ['Maguindanao del Norte', 'Maguindanao del Sur']}
+
+==============================================================================
+Task 3: Anomaly 1 - Batanes
+==============================================================================
+Batanes monthly prices with a value: 0 of 144 (2014-2025)
+Zero usable price data confirmed -> YES, drop Batanes
+Batanes production exists (20 quarters) with 5 zero-value quarter(s), but it cannot be joined to a price.
+
+==============================================================================
+Task 3: Anomaly 2 - Bulacan 2025
+==============================================================================
+Price: 12 of 12 months are missing (NaN), 0 months are zero.
+  -> All 2025 prices are MISSING, not zero. Keep as NaN; never fill with 0.
+Production: 0 of 4 quarters are missing, 0 are zero.
+  2025 quarterly production (MT): {'2025 Quarter 1': 75032.0, '2025 Quarter 2': 88120.0, '2025 Quarter 3': 37934.0, '2025 Quarter 4': 155190.0}
+  -> Production is reported but price is not: Bulacan 2025 cannot be joined.
+  Note: run_pipeline.py later estimates these prices and marks them as estimates.
+
+==============================================================================
+Task 3: Zero-value check
+==============================================================================
+Production zeros (benchmark quarters): 30
+  Batanes - 2017 Quarter 1
+  Batanes - 2020 Quarter 1
+  Batanes - 2020 Quarter 2
+  Batanes - 2023 Quarter 1
+  Batanes - 2025 Quarter 1
+  Sulu - 2014 Quarter 1
+  Sulu - 2014 Quarter 2
+  Sulu - 2014 Quarter 4
+  Sulu - 2017 Quarter 1
+  Sulu - 2017 Quarter 2
+  Sulu - 2017 Quarter 4
+  Sulu - 2020 Quarter 1
+  Sulu - 2020 Quarter 2
+  Sulu - 2020 Quarter 4
+  Sulu - 2023 Quarter 1
+  Sulu - 2023 Quarter 2
+  Sulu - 2023 Quarter 3
+  Sulu - 2025 Quarter 2
+  Sulu - 2025 Quarter 3
+  Sulu - 2025 Quarter 4
+  Tawi-tawi - 2014 Quarter 1
+  Tawi-tawi - 2014 Quarter 2
+  Tawi-tawi - 2017 Quarter 1
+  Tawi-tawi - 2017 Quarter 2
+  Tawi-tawi - 2020 Quarter 1
+  Tawi-tawi - 2020 Quarter 2
+  Tawi-tawi - 2023 Quarter 1
+  Tawi-tawi - 2023 Quarter 2
+  Tawi-tawi - 2025 Quarter 1
+  Tawi-tawi - 2025 Quarter 2
+Price zeros (benchmark months): 0
+
+==============================================================================
+Task 3: Province-name key match (integration key)
+==============================================================================
+Provinces in production: 86 | in prices: 86
+In production only: none
+In prices only    : none
+Keys match exactly -> True
+
+==============================================================================
+Match rate by region, all quarters 2014-2025
+==============================================================================
+                                                         provinces  match_pct_all  match_pct_with_price_data
+region                                                                                                      
+BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)          5           30.4                       50.7
+CORDILLERA ADMINISTRATIVE REGION (CAR)                           6           69.1                       69.1
+MIMAROPA REGION                                                  6           72.6                       87.1
+NEGROS ISLAND REGION                                             4           55.2                       73.6
+REGION I (ILOCOS REGION)                                         4          100.0                      100.0
+REGION II (CAGAYAN VALLEY)                                       5           80.0                      100.0
+REGION III (CENTRAL LUZON)                                       7           98.8                       98.8
+REGION IV-A (CALABARZON)                                         5          100.0                      100.0
+REGION IX (ZAMBOANGA PENINSULA)                                  4           91.1                       91.1
+REGION V (BICOL REGION)                                          6           88.5                       88.5
+REGION VI (WESTERN VISAYAS)                                      5          100.0                      100.0
+REGION VII (CENTRAL VISAYAS)                                     2           65.6                       65.6
+REGION VIII (EASTERN VISAYAS)                                    6           87.5                       87.5
+REGION X (NORTHERN MINDANAO)                                     5           80.4                       80.4
+REGION XI (DAVAO REGION)                                         6           78.8                       78.8
+REGION XII (SOCCSKSARGEN)                                        4          100.0                      100.0
+REGION XIII (CARAGA)                                             6           66.7                      100.0
+
+==============================================================================
+SUMMARY - ALL REGIONS
+==============================================================================
+1. Provinces/cities after cleaning: 86 in 17 regions.
+2. No price data at all (7): Bacolod City, Batanes, Butuan City, Dinagat Islands, Puerto Princesa City, Sulu, Tawi-tawi.
+3. Provinces with some price data: 79; average missing months 20.1% (benchmark years 20.2%).
+4. More than half of months missing: 12 provinces:
+                                                                    region  price_missing_pct
+Place                                                                                        
+Camiguin                                      REGION X (NORTHERN MINDANAO)               99.3
+Benguet                             CORDILLERA ADMINISTRATIVE REGION (CAR)               98.6
+Davao Occidental                                  REGION XI (DAVAO REGION)               95.8
+Mountain Province                   CORDILLERA ADMINISTRATIVE REGION (CAR)               93.1
+Siquijor                                              NEGROS ISLAND REGION               91.7
+Marinduque                                                 MIMAROPA REGION               83.3
+Eastern Samar                                REGION VIII (EASTERN VISAYAS)               75.7
+Lanao del Sur      BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)               75.0
+Basilan            BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO (BARMM)               75.0
+Cebu                                          REGION VII (CENTRAL VISAYAS)               75.0
+Catanduanes                                        REGION V (BICOL REGION)               68.1
+Northern Samar                               REGION VIII (EASTERN VISAYAS)               61.1
+5. Match rate: 80.7% of all province-quarters; 87.9% for provinces with price data. (A quarter counts if at least one month has a price.)
+6. Production values still missing: 198 of 4128 province-quarters.
+
+==============================================================================
+Raw file integrity
+==============================================================================
+Raw CSV files unchanged after run: True
