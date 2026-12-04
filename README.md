@@ -3,7 +3,7 @@
 **DSA4153 Final Project, Group 2**
 **Members:** Gillian Maxine Estilloso, Hans Adrian Laudato, Kaycelyn Tigas, Giana Elisha Tuplano
 **Repository:** https://github.com/gillianmaxine18/-DSA4153-Final-Project
-**Final commit:** `<PASTE FINAL COMMIT HASH>` (branch `main`)
+**Final commit:** `d8c6f3a` (branch `main`)
 **Tested with:** Python 3.12 (Python 3.14 failed to install the pinned dependencies; see `docs/peer_reproduction.md`)
 
 A reproducible Python pipeline that loads two Philippine Statistics Authority (PSA) tables, palay volume of production and palay farmgate prices, cleans and validates them, joins them by province and quarter, and answers three analytical questions for all 17 regions.
