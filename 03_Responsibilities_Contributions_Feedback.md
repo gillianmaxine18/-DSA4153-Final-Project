@@ -95,7 +95,9 @@ Each item lists the primary programmer and the reviewer.
   - Work: standardized raw PSA province/region names, handled footnote tokens and zero-quarter missingness rules, aggregated monthly prices to quarters, documented the 107,818 MT BARMM structural gap, and authored `docs/data_documentation.md` and Report Sections 1–2.
   - Evidence: `db3a205`
 - **Giana Elisha Tuplano** (Integration, Testing and Execution)
-  - Work: [FILL IN]
+  - Work: Peer reproduction of the full pipeline on a fresh clone (macOS, Python 3.12),
+  logged in `docs/peer_reproduction.md`, including the finding that raw-data
+  hashes in `run_report.json` depend on line endings and absolute paths. Reviewed the group's code and outputs and wrote up findings (listed below). NumPy explanation and hand check for the bootstrap imputation.
   - Evidence: `520aa71`
 
 ---
