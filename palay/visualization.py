@@ -1,4 +1,3 @@
-
 """Charts. The 2019 policy date is marked on the continuous 2014-2025 series."""
 import re
 import textwrap
@@ -39,11 +38,11 @@ def price_trends(joined, path):
         # One column per province on a full quarterly calendar, so gaps stay visible.
         wide = sub.pivot(index="date", columns="key", values="price").reindex(calendar)
         for key in wide:
-            ax.plot(wide.index, wide[key], color="#9aa5b1", linewidth=0.7, marker=".",
+            ax.plot(wide.index, wide[key], color="#B9D3A0", linewidth=1, marker=".",
                     markersize=2)
-        ax.plot(wide.median(axis=1), color="#1f4e79", linewidth=2, label="regional median")
+        ax.plot(wide.median(axis=1), color="#4E7A3A", linewidth=2, label="regional median")
         marked = sub[sub.price_imputed.eq(True)]
-        ax.scatter(marked.date, marked.price, marker="x", color="#c0392b", label="imputed",
+        ax.scatter(marked.date, marked.price, marker="x", color="#D6455D", label="imputed",
                    zorder=3)
         ax.axvline(pd.Timestamp(config.RTL_EFFECTIVE), color="black", linestyle="--",
                    linewidth=1, label="RA 11203 takes effect")
@@ -69,13 +68,14 @@ def growth_scatter(growth, outliers, path, estimated=frozenset()):
     fig, ax = plt.subplots(figsize=(8, 6))
     flagged = data.key.map(lambda k: (k, interval) in outliers)
     ax.scatter(data[~flagged].production_growth * 100, data[~flagged].price_growth * 100,
-               label="province")
+               color="#B9D3A0", edgecolors="#4E7A3A", label="province")
     ax.scatter(data[flagged].production_growth * 100, data[flagged].price_growth * 100,
-               marker="D", label="has a flagged outlier year (kept)")
+               marker="D", color="#F4A6B7", edgecolors="#B03A52",
+               label="has a flagged outlier year (kept)")
     marked = data[data.key.isin(estimated)]
     if len(marked):
         ax.scatter(marked.production_growth * 100, marked.price_growth * 100, s=140,
-                   facecolors="none", edgecolors="#c0392b", label="uses an estimated value")
+                   facecolors="none", edgecolors="#D6455D", label="uses an estimated value")
         for row in marked.itertuples():
             ax.annotate(row.province, (row.production_growth * 100, row.price_growth * 100),
                         textcoords="offset points", xytext=(8, 4), fontsize=8)
@@ -92,7 +92,9 @@ def flag_ranking(summary, path):
     data = summary[summary.years_flagged > 0].head(25).iloc[::-1]
     fig, ax = plt.subplots(figsize=(9, max(3, 0.32 * len(data) + 1.5)))
     labels = data.province + " (" + data.region.map(short_region) + ")"
-    ax.barh(labels, data.years_flagged, color="#1f4e79")
+    persistent = data.years_flagged >= config.PERSISTENT_YEARS
+    ax.barh(labels, data.years_flagged, edgecolor="#4E7A3A",
+            color=persistent.map({True: "#F4A6B7", False: "#B9D3A0"}))
     ax.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True))
     ax.axvline(config.PERSISTENT_YEARS - 0.5, color="black", linestyle="--", linewidth=1)
     ax.set_xlabel("Benchmark years flagged\n(high production, price below regional median)")
