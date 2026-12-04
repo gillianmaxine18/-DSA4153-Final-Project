@@ -4,6 +4,8 @@
 - **Repository:** `https://github.com/gillianmaxine18/-DSA4153-Final-Project`
 - **Branch Verified:** `main`
 - **Commit Hash Tested:** `661505f3a20a70842c80714d4094a2b70f540bb4`
+- **Final submission commit:** `<final hash>`
+- **Difference between the two:** Commits after `661505f` changed only [list from the diff, e.g. documentation, the notebook title, the benchmark script, the README]. No changes were made to `palay/`, `run_pipeline.py`, `tests/`, `data/` or `requirements.txt`, so the reproduction results apply to the final commit.
 - **Tester:** Giana Elisha Tuplano (fresh directory clone, macOS)
 - **Python Version:** `Python 3.12.13` (3.12, conda environment `dsa4153`)
 
