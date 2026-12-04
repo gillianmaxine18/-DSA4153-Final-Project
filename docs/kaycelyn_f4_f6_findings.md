@@ -1,10 +1,12 @@
 # F4 & F6 Findings: Missingness Audit, BARMM Gap & Bulacan 2025 Sensitivity
 
 ## 1. Missing Value Profile & BARMM Total Gap (F6)
-- All missing observations in production and farmgate price series are logged in `outputs/imputation_log_production.csv`, `outputs/imputation_log_price.csv`, and `outputs/pattern_check.csv`.
-- **BARMM Total Gap:** All regions are included in the diagnostic pipeline, including BARMM. In the national PSA OpenSTAT tables, BARMM exhibits a structural reporting discrepancy where regional production exceeds the sum of its listed provinces by **107,818 MT**; rather than excluding BARMM, this unexplained gap is explicitly documented in `docs/data_documentation.md` and retained in the dataset for transparency.
+- Every estimated or still-missing value is logged in `outputs/imputation_log_production.csv` and `outputs/imputation_log_price.csv`. In the all-region run, 8 production quarters and 6 price quarters were estimated, and 420 price province-quarters remain missing because there is too little history.
+- **BARMM total gap:** all regions are included in the pipeline, including BARMM. In the PSA OpenSTAT tables, BARMM's regional production exceeds the sum of its listed provinces by **107,818 MT**. The gap is unexplained. It is documented in `docs/data_documentation.md` and kept in the data and not forced to balance.
 
-## 2. Sensitivity Comparison: With vs. Without Bulacan 2025 Estimates (F4)
-- Bulacan (Region III) exhibits missing 2025 entries in the raw release.
-- Rather than silently overwriting 2025 with extrapolated values in the primary panel, `palay/cleaning.py` retains Bulacan 2025 missing entries as `NaN` in the baseline dataset and records alternative imputation behaviour in `outputs/imputation_alternative.csv` and `outputs/imputation_backtest.csv`.
-- This guarantees that Central Luzon (Region III) production and price-divergence rankings are not driven by synthetic 2025 assumptions.
+## 2. Sensitivity: With vs. Without Bulacan 2025 Estimates (F4)
+- Bulacan's 2025 prices are missing in the raw release.
+- The pipeline estimates them from the province's own history (bootstrap) and marks them as estimated (`outputs/imputation_log_price.csv`). The "observed only" results exclude them. The "with imputed" results are shown only as a sensitivity check.
+- The two estimation methods disagree. The historical-trend estimate is 19.4-28.2 PHP/kg, and the peer-change estimate is 12.6-20.3 PHP/kg (`outputs/imputation_alternative.csv`). With the historical-trend value, Bulacan 2025 is flagged as an outlier (modified z = 4.72).
+- In the backtest, the historical-trend method misses hidden values by a median of 49.07% and the peer method by 4.07% (`outputs/imputation_backtest.csv`).
+- **Decision:** the main conclusions use observed prices only, so Central Luzon's rankings are not driven by estimated 2025 values.
