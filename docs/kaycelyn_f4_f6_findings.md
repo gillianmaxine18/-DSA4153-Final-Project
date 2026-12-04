@@ -2,7 +2,7 @@
 
 ## 1. Missing Value Profile & BARMM Total Gap (F6)
 - All missing observations in production and farmgate price series are logged in `outputs/imputation_log_production.csv`, `outputs/imputation_log_price.csv`, and `outputs/pattern_check.csv`.
-- **BARMM Total Gap:** In national PSA OpenSTAT tables, BARMM exhibits a major structural reporting discontinuity across historical series. Scoping the core diagnostic pipeline strictly to **Regions I, II, and III (16 provinces)** isolates the primary Luzon rice-granary belt from BARMM's structural reporting break while preserving clean sub-national comparability.
+- **BARMM Total Gap:** All regions are included in the diagnostic pipeline, including BARMM. In the national PSA OpenSTAT tables, BARMM exhibits a structural reporting discrepancy where regional production exceeds the sum of its listed provinces by **107,818 MT**; rather than excluding BARMM, this unexplained gap is explicitly documented in `docs/data_documentation.md` and retained in the dataset for transparency.
 
 ## 2. Sensitivity Comparison: With vs. Without Bulacan 2025 Estimates (F4)
 - Bulacan (Region III) exhibits missing 2025 entries in the raw release.
