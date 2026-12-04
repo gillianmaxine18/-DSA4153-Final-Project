@@ -51,19 +51,23 @@
 | `data/prices_all.csv` | `Commodity` | string | Palay grade (`Other Variety, dry` / `Fancy, dry`) |
 | `data/prices_all.csv` | `2014 January` … `2025 December` | string / float | Monthly farmgate price in PHP/kg (`..` denotes missing/not reported) |
 
-### 5.2 Core Analytical & Diagnostic Outputs (`outputs/`)
-| File | Key Columns | Type | Description |
-| :--- | :--- | :--- | :--- |
-| `clean_quarterly_joined.csv` | `region`, `province`, `year`, `quarter`, `production_mt`, `price_php_kg` | string, int, float | Harmonized province-year-quarter panel joining cleaned production volume (MT) and quarterly averaged farmgate price (PHP/kg) |
-| `annual_panel.csv` | `region`, `province`, `year`, `annual_production_mt`, `mean_price_php_kg` | string, int, float | Province-year aggregated panel used for annual growth rates and pre/post-2019 RTL comparisons |
-| `q1_price_change.csv` | `province`, `region`, `year`, `pct_change`, `series_type` | string, int, float | Diagnostic output answering Q1 (annualized price trajectories; `observed_only` vs. `with_imputed`) |
-| `q2_correlation.csv` | `province`, `region`, `r`, `p_value`, `n_years`, `series_type` | string, int, float | Diagnostic output answering Q2 (Spearman rank correlation between production and price growth) |
-| `q3_yearly_flags.csv` & `q3_summary.csv` | `province`, `region`, `year`, `modified_z`, `years_flagged`, `years_flagged_full_year`, `years_flagged_old_regions` | string, int, float | Diagnostic outputs answering Q3 (high-production / low-price divergence screening and multi-year persistence) |
-| `outliers.csv` | `province`, `year`, `metric`, `value`, `modified_z`, `series_type` | string, int, float | Individual province-year outliers retained for diagnostic review |
-| `rtl_before_after_by_region.csv` & `_by_province.csv` | `region`/`province`, `before_median`, `after_median`, `pct_change`, `n_provinces` | string, float, int | Observed nominal median farmgate prices pre-2019 (2014, 2017) vs. post-2019 (2020, 2023, 2025) |
-| `rtl_benchmark_year_medians.csv` | `year`, `median_price_php_kg` | int, float | Nationwide observed median farmgate price per benchmark year (2014, 2017, 2020, 2023, 2025) |
-| `imputation_log_price.csv` & `imputation_log_production.csv` | `province`, `year`, `quarter`, `estimated_value`, `rule` | string, int, float | Audit log of every imputed cell and the estimation rule applied |
-| `imputation_backtest.csv` & `imputation_alternative.csv` | `province`, `year`, `observed`, `predicted`, `abs_pct_error` | string, int, float | Backtest accuracy check comparing bootstrap trend estimates against observed values and peer-method bounds |
-| `match_rate_by_region.csv` | `region`, `total_rows`, `matched_rows`, `match_rate` | string, int, float | Integration match-rate verification across all regions |
-| `pattern_check.csv` | `model`, `train_error`, `test_error`, `beats_baselines` | string, float, bool | Out-of-sample generalization check (trained 2016–2022, tested 2023–2025) |
-| `run_report.json` | `warnings`, `places_per_level`, `dropped_provinces`, `imputed_counts`, `backtest_error` | JSON object | Machine-readable quality and validation audit summary for the pipeline run |
+### 5.2 Output Files (`outputs/`) - column names taken from the files the pipeline actually writes
+
+| File | Columns | Meaning |
+| :--- | :--- | :--- |
+| `clean_quarterly_joined.csv` | `key, province, region, year, quarter, production, prod_imputed, price, price_imputed, n_months` | Province-quarter panel. `production` in MT; `price` in PHP/kg (mean of the quarter's monthly prices); `n_months` = months with a price; `*_imputed` = True if estimated |
+| `annual_panel.csv` | `key, province, region, year, price, price_quarters, production, prod_quarters, price_imputed, prod_imputed` | Province-year panel. `price` = annual mean PHP/kg; `production` = annual MT; `*_quarters` = quarters available |
+| `q1_price_change.csv` | `key, province, region, price_growth, production_growth, interval, rank_national, rank_in_region, run` | Annualized price and production growth per province per benchmark interval, with ranks. `run` = observed only / with imputed |
+| `q2_correlation.csv` | `run, interval, group, n, spearman, spearman_p, pearson, pearson_p` | Correlation of production growth and price growth (nationwide and per region); `n` = provinces |
+| `q3_yearly_flags.csv` | `key, province, region, year, price, production, price_imputed, prod_imputed, price_gap, flag, run` | Per benchmark year: whether the province has high production and a price below its regional median (`flag`); `price_gap` = difference from the regional median |
+| `q3_summary.csv` | `key, province, region, years_compared, years_flagged, persistent, years_flagged_strict, persistent_strict, years_compared_full_year, years_flagged_full_year, persistent_full_year, years_flagged_old_regions, run` | Years flagged per province; `persistent` = flagged in at least 3 years; the other columns are robustness checks |
+| `outliers.csv` | `key, province, region, year, price, price_quarters, production, prod_quarters, price_imputed, prod_imputed, price_change, production_change, uses_imputed, modified_z, is_outlier` | Year-on-year changes with modified z-score; outliers are flagged and kept, not removed |
+| `rtl_before_after_by_region.csv` | `group, provinces, median_pre_2019_php_kg, median_post_2019_php_kg, median_change_pct, provinces_higher_after, provinces_lower_after, median_change_2017_to_2020_pct` | 2019 Rice Tariffication Law before/after medians (pre = 2014, 2017; post = 2020, 2023, 2025), nominal |
+| `rtl_before_after_by_province.csv` | `key, province, region, pre_2019_avg, post_2019_avg, price_2017, price_2020, change_pct, change_2017_to_2020_pct` | Same comparison per province |
+| `rtl_benchmark_year_medians.csv` | `year, provinces, median_php_kg` | Nationwide median price in each benchmark year |
+| `imputation_log_price.csv`, `imputation_log_production.csv` | `province, year, quarter, history, status` | Audit log of every estimated or still-missing value |
+| `imputation_backtest.csv` | `region, province, year, quarter, actual, estimate, abs_pct_error, peer_estimate, peer_abs_pct_error` | Hidden-value test of the two estimation methods |
+| `imputation_alternative.csv` | `province, year, quarter, historical_trend, peer_change, peers` | Side-by-side estimates from the two methods |
+| `match_rate_by_region.csv` | `region, observed_pct, after_imputation_pct` | Share of province-quarters with both production and price |
+| `pattern_check.csv` | `model, train_mae, test_mae, n_train, n_test` | Out-of-sample check against a baseline |
+| `run_report.json` | (JSON) | Warnings, place counts, dropped provinces, imputation counts, backtest errors, raw-file hashes |
